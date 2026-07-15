@@ -1,22 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="100%" height="100%">
-  <!-- Definitions of gradients, filters, etc. -->
+  <style>
+    @keyframes drawLine {
+      from { stroke-dashoffset: 800; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.3; r: 4px; }
+      50% { opacity: 0.9; r: 6px; }
+    }
+    .data-line-1 {
+      stroke-dasharray: 800;
+      stroke-dashoffset: 800;
+      animation: drawLine 6s linear infinite;
+    }
+    .data-line-2 {
+      stroke-dasharray: 800;
+      stroke-dashoffset: 800;
+      animation: drawLine 8s linear infinite;
+    }
+    .node-1 { animation: pulse 2s infinite ease-in-out; }
+    .node-2 { animation: pulse 2.5s infinite ease-in-out 0.5s; }
+    .node-3 { animation: pulse 3s infinite ease-in-out 1s; }
+    .text-title {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      font-weight: 800;
+      fill: #FFFFFF;
+      letter-spacing: 2px;
+    }
+    .text-subtitle {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      font-weight: 500;
+      letter-spacing: 4px;
+    }
+  </style>
+
   <defs>
     <!-- Background Gradient -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="50%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#070A10"/>
+      <stop offset="100%" stop-color="#05070B"/>
     </linearGradient>
     
-    <!-- Accent Gradient -->
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0EA5E9"/>
-      <stop offset="100%" stop-color="#0D9488"/>
+    <!-- Accent Gradient Cyan -->
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
     </linearGradient>
-    
+
+    <!-- Accent Gradient Emerald -->
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+
     <!-- Subtle glow filter -->
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feGaussianBlur stdDeviation="8" result="blur" />
       <feComposite in="SourceGraphic" in2="blur" operator="over"/>
     </filter>
   </defs>
@@ -24,48 +63,35 @@
   <!-- Background -->
   <rect width="800" height="240" rx="12" fill="url(#bgGrad)" />
 
-  <!-- Premium Geometric Details (Stripe/Linear style) -->
-  <!-- Top-right abstract wave/glow -->
-  <circle cx="750" cy="-50" r="200" fill="#0EA5E9" opacity="0.12" filter="url(#glow)" />
-  <circle cx="800" cy="120" r="150" fill="#0D9488" opacity="0.08" filter="url(#glow)" />
-  
-  <!-- Left accent line -->
-  <rect x="0" y="0" width="6" height="240" rx="3" fill="url(#accentGrad)" />
+  <!-- Animated Data Flow / Line Charts in Background -->
+  <!-- Line 1: Cyan -->
+  <path class="data-line-1" d="M 450,200 Q 520,60 580,150 T 700,90 T 800,120" fill="none" stroke="url(#cyanGrad)" stroke-width="2.5" opacity="0.35" />
+  <!-- Line 2: Emerald -->
+  <path class="data-line-2" d="M 400,160 Q 480,180 550,100 T 680,140 T 800,70" fill="none" stroke="url(#emeraldGrad)" stroke-width="2" opacity="0.25" />
 
-  <!-- Tech Grid Background Pattern -->
-  <g opacity="0.05">
-    <path d="M 0,40 L 800,40 M 0,80 L 800,80 M 0,120 L 800,120 M 0,160 L 800,160 M 0,200 L 800,200" stroke="#FFFFFF" stroke-width="1"/>
-    <path d="M 100,0 L 100,240 M 200,0 L 200,240 M 300,0 L 300,240 M 400,0 L 400,240 M 500,0 L 500,240 M 600,0 L 600,240 M 700,0 L 700,240" stroke="#FFFFFF" stroke-width="1"/>
+  <!-- Pulsing Data Nodes -->
+  <circle class="node-1" cx="580" cy="150" r="5" fill="#06B6D4" filter="url(#glow)" />
+  <circle class="node-2" cx="700" cy="90" r="5" fill="#0EA5E9" filter="url(#glow)" />
+  <circle class="node-3" cx="550" cy="100" r="4" fill="#10B981" filter="url(#glow)" />
+
+  <!-- Grid overlay -->
+  <g opacity="0.04">
+    <path d="M 0,30 L 800,30 M 0,60 L 800,60 M 0,90 L 800,90 M 0,120 L 800,120 M 0,150 L 800,150 M 0,180 L 800,180 M 0,210 L 800,210" stroke="#FFFFFF" stroke-width="0.8"/>
+    <path d="M 50,0 L 50,240 M 100,0 L 100,240 M 150,0 L 150,240 M 200,0 L 200,240 M 250,0 L 250,240 M 300,0 L 300,240 M 350,0 L 350,240 M 400,0 L 400,240 M 450,0 L 450,240 M 500,0 L 500,240 M 550,0 L 550,240 M 600,0 L 600,240 M 650,0 L 650,240 M 700,0 L 700,240 M 750,0 L 750,240" stroke="#FFFFFF" stroke-width="0.8"/>
   </g>
 
   <!-- Typography -->
+  <!-- Left Side Accent bar -->
+  <rect x="0" y="0" width="6" height="240" rx="3" fill="url(#cyanGrad)" />
+
   <!-- Name -->
-  <text x="60" y="105" 
-        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
-        font-size="36" 
-        font-weight="800" 
-        letter-spacing="2" 
-        fill="#FFFFFF">
-    BHANUPRATAP SINGH
-  </text>
+  <text x="60" y="105" class="text-title" font-size="36">BHANUPRATAP SINGH</text>
   
   <!-- Title / Tagline -->
-  <text x="60" y="145" 
-        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
-        font-size="16" 
-        font-weight="500" 
-        letter-spacing="4" 
-        fill="url(#accentGrad)">
-    SOFTWARE ENGINEER &amp; FULL-STACK DEVELOPER
-  </text>
+  <text x="60" y="145" class="text-subtitle" font-size="16" fill="url(#cyanGrad)">DATA SCIENTIST &amp; DATA ANALYST</text>
 
   <!-- Key Areas -->
-  <text x="60" y="185" 
-        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
-        font-size="13" 
-        font-weight="400" 
-        letter-spacing="1" 
-        fill="#9CA3AF">
-    Python &amp; Backends  •  Modern Web Apps  •  AI &amp; Automation
+  <text x="60" y="185" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="400" letter-spacing="1" fill="#9CA3AF">
+    Machine Learning  •  Statistical Analysis  •  Data Visualization  •  Predictive Modeling
   </text>
 </svg>

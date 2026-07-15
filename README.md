@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <strong>Software Engineer &amp; Full-Stack Developer</strong><br />
-  Specializing in building robust backend services with Python, interactive web applications, and automated solutions.
+  <strong>Data Scientist &amp; Data Analyst</strong><br />
+  Specializing in statistical analysis, machine learning modeling, and clean data visualizations to drive business decisions.
 </p>
 
 <p align="center">
@@ -23,61 +23,63 @@
 
 ---
 
-### 💻 About Me
+### 📊 About Me
 
-I am a results-driven developer passionate about crafting clean, efficient, and maintainable code. My experience ranges from scripting automation tools to developing data-focused web applications.
+I am a Data Science and Data Analysis enthusiast passionate about translating raw data into actionable business intelligence. From designing relational database structures to developing machine learning predictions and financial analytics, I focus on precision and efficiency.
 
-*   🔭 **Current Focus:** Expanding expertise in scalable web architectures and AI integrations.
-*   🌱 **Learning:** Advanced data science architectures, cloud deployment strategies.
-*   💬 **Ask Me About:** Python automation, database design, and structured system workflows.
-*   ⚡ **Fun Fact:** I love optimizing repetitive workflows to run in a single click.
+*   🔭 **Current Focus:** Advanced predictive modeling and real-time streaming data analytics.
+*   🌱 **Learning:** Deep learning architectures, cloud data warehousing, and Big Data technologies.
+*   💬 **Ask Me About:** Python scripts, exploratory data analysis (EDA), and regression/classification workflows.
+*   ⚡ **Fun Fact:** I love visualizing complex datasets and creating clean dashboards that tell a story.
 
 ---
 
-### 🛠️ Core Competencies
+### 🛠️ Technical Stack
 
 <table width="100%">
   <tr>
     <td width="33%" valign="top">
       <h4>Languages</h4>
       <img src="https://img.shields.io/badge/Python-%231E293B?style=flat-square&logo=python&logoColor=white" alt="Python" /><br/>
-      <img src="https://img.shields.io/badge/JavaScript-%231E293B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /><br/>
-      <img src="https://img.shields.io/badge/HTML5-%231E293B?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /><br/>
-      <img src="https://img.shields.io/badge/CSS3-%231E293B?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+      <img src="https://img.shields.io/badge/SQL-%231E293B?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" /><br/>
+      <img src="https://img.shields.io/badge/R-%231E293B?style=flat-square&logo=r&logoColor=white" alt="R" /><br/>
+      <img src="https://img.shields.io/badge/HTML5/CSS3-%231E293B?style=flat-square&logo=html5&logoColor=white" alt="HTML/CSS" />
     </td>
     <td width="33%" valign="top">
-      <h4>Frameworks &amp; Runtimes</h4>
-      <img src="https://img.shields.io/badge/Node.js-%231E293B?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /><br/>
-      <img src="https://img.shields.io/badge/Express-%231E293B?style=flat-square&logo=express&logoColor=white" alt="Express" /><br/>
-      <img src="https://img.shields.io/badge/Flask-%231E293B?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+      <h4>ML &amp; Data Analysis</h4>
+      <img src="https://img.shields.io/badge/Pandas-%231E293B?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /><br/>
+      <img src="https://img.shields.io/badge/NumPy-%231E293B?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /><br/>
+      <img src="https://img.shields.io/badge/Scikit--Learn-%231E293B?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" /><br/>
+      <img src="https://img.shields.io/badge/TensorFlow-%231E293B?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
     </td>
     <td width="33%" valign="top">
-      <h4>Databases &amp; Tools</h4>
-      <img src="https://img.shields.io/badge/Git-%231E293B?style=flat-square&logo=git&logoColor=white" alt="Git" /><br/>
+      <h4>Databases &amp; Visualization</h4>
+      <img src="https://img.shields.io/badge/Tableau-%231E293B?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" /><br/>
       <img src="https://img.shields.io/badge/PostgreSQL-%231E293B?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /><br/>
-      <img src="https://img.shields.io/badge/SQLite-%231E293B?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/SQLite-%231E293B?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /><br/>
+      <img src="https://img.shields.io/badge/Jupyter-%231E293B?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
     </td>
   </tr>
 </table>
 
 ---
 
-### 📂 Highlighted Projects
+### 📂 Selected Projects
 
 #### 📈 [AI-Loan-Planner](https://github.com/Bhanupratap12singh/AI-Loan-Planner)
-*An intelligent loan planning interface designed to evaluate repayment structures and plan finances with interactive visualizations.*
-*   **Technologies:** HTML, CSS, JavaScript, Financial Formulas.
-*   **Key Feature:** High-fidelity charts showing amortizations and interest payments.
-
-#### 📚 [Library Management System](https://github.com/Bhanupratap12singh/Library)
-*A structured system for tracking, cataloging, and managing books and user borrow history.*
-*   **Technologies:** Python, SQLite, OOP Principles.
-*   **Key Feature:** Clean CLI/GUI transaction validation and status updates.
+*An interactive planner and analytics tool that calculates amortization schedules and projects loan repayment structures using predictive financial analytics.*
+*   **Domain:** Financial Analytics & Web Interface.
+*   **Key Highlight:** Structured loan cost simulation and dynamic data rendering.
 
 #### 🐍 [Bhanupratap Python](https://github.com/Bhanupratap12singh/Bhanupratap-python)
-*A dedicated repository containing utility scripts, data processors, and automation workflows.*
-*   **Technologies:** Python, Pandas, File I/O.
-*   **Key Feature:** Reusable automation modules for daily tasks and backend data manipulation.
+*A dedicated repository containing utility scripts, exploratory data processors, and automation workflows.*
+*   **Domain:** Python Automation & Data Pipelines.
+*   **Key Highlight:** Reusable automation modules for parsing structured data and generating file outputs.
+
+#### 📚 [Library Management System](https://github.com/Bhanupratap12singh/Library)
+*A structured system for tracking, cataloging, and managing books and user borrow history with relational tables.*
+*   **Domain:** Database Design & Transaction Logic.
+*   **Key Highlight:** Clean relational data normalization and schema design using SQLite.
 
 ---
 
@@ -88,20 +90,6 @@ I am a results-driven developer passionate about crafting clean, efficient, and 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhanupratap12singh&layout=compact&theme=default&bg_color=0b0f19&title_color=0ea5e9&text_color=9ca3af&icon_color=0ea5e9&border_color=1e293b" alt="Top Langs" height="150" />
 </p>
 
-<!-- 
-For Charcoal & Gold Theme Stats Cards, replace the above links with:
-Stats Card:
-https://github-readme-stats.vercel.app/api?username=Bhanupratap12singh&show_icons=true&theme=default&bg_color=141414&title_color=d4af37&text_color=9ca3af&icon_color=d4af37&border_color=2e2e2e
-
-Top Languages Card:
-https://github-readme-stats.vercel.app/api/top-langs/?username=Bhanupratap12singh&layout=compact&theme=default&bg_color=141414&title_color=d4af37&text_color=9ca3af&icon_color=d4af37&border_color=2e2e2e
--->
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bhanupratap12singh&theme=default&background=0b0f19&ring=0ea5e9&fire=0d9488&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=0ea5e9&sideLabels=9ca3af&dates=9ca3af" alt="GitHub Streak" />
 </p>
-
-<!-- 
-For Charcoal & Gold Theme Streak, replace with:
-https://github-readme-streak-stats.herokuapp.com/?user=Bhanupratap12singh&theme=default&background=141414&ring=d4af37&fire=f59e0b&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=d4af37&sideLabels=9ca3af&dates=9ca3af
--->
