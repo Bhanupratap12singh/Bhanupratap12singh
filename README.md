@@ -1,7 +1,7 @@
 # Hi there, I'm Bhanupratap Singh 👋
 
 <p align="center">
-  <img src="profile-banner.svg" alt="Bhanupratap Singh Banner" width="100%" />
+  <img src="profile-banner-animated.svg" alt="Bhanupratap Singh Banner" width="100%" />
 </p>
 
 <p align="center">
